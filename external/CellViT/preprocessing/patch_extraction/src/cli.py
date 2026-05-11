@@ -21,6 +21,8 @@ from configs.python.config import ANNOTATION_EXT, LOGGING_EXT, WSI_EXT
 from utils.logger import Logger
 
 
+import utils.transport
+import utils.session
 class PreProcessingYamlConfig(BaseModel):
     """For explanation, see PreProcessingParser"""
 
